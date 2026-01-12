@@ -1,0 +1,164 @@
+<DOCTYPE html>
+    <html lang="es">
+    <!--lang=español-->
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>La mejor comida chilena</title>
+        <link rel="stylesheet" type="text/css" href="restaurante_chileno_css.css">
+
+    </head> <!--encabezado, href indica ruta para css, type texto-->
+
+    <body> <!--cuerpo-->
+        <header><!--encabezado cuerpo-->
+            <img id="icon1" src="pngwing.com (4).png" alt="imagen_página">
+            <h1>Restaurante gastronomia chilena</h1><!--titulo parte superior-->
+            <h2 class="titulo2" style="font-size: small;">Carnes, Pescado, Mariscos, Humitas, caldos, estofados</h2>
+            <div id="selection_menu"> <!--container div con el formulario de login para reservas-->
+                <!--<form action="login.html" method="post">metodo post ingresar datos-->
+
+                <!--<input type="text" name="usuario"> usuario ingresa nombre-->
+                <!--  <input type="password" password="contraseña">-->
+                <!--<form action="bienvenida.php" method="POST">-->
+                <!-- <input type="submit" value="reservas">-->
+                <!--para realizar un cuadro de comentario se usa textarea-->
+
+                <a href="formulario.php" class='btn btn-success'>Haga su reservación aquí</a>
+                <a href="vista_restaurante_2.html" id="pastel" class="boton_menu">Pastel de choclo bonito </a>
+                <a href="vista_restaurante_3.html" id="carne" class="boton_menu"> La más sabrosa carne a la
+                    cacerola receta criolla</a>
+                <a href="vista_restaurante_4.html" id="cazuela" class="boton_menu">La mejor cazuela de chile</a>
+                <!--<form>
+
+                    <a href="formulario.php" class='btn btn-primary '>salir</a>
+
+                </form>-->
+            </div> <!--a para redirigir a href que es la ruta para otra vista con los platos-->
+        </header>
+        <div class="container">
+            <p>Todos los platos son preparados con productos frescos. Especialidades en carnes a la parrilla.<br>
+                Menú diario,promociones. <br>
+                Abierto todos los días, ingrese contactenos para su reservación
+            </p><!--parrafo-->
+
+            <div class="sub_container">
+
+                <div class="video-container">
+                    <h1 class="text-3xl font-bold mb-4">Conoce Nuestro Restaurante</h1>
+                    <p class="text-lg mb-4">Mira nuestro video y descubre la experiencia de la auténtica gastronomía
+                        chilena.</p>
+
+                    <!-- El video, no usa JavaScript para la reproducción. -->
+                    <video controls autoplay muted loop
+                        poster="https://placehold.co/800x450/f0e3d2/333333?text=Video+del+Restaurante">
+
+                        <source src="Receta_Pastel_De_Choclo_chileno.mp4" type="video/mp4">
+                        Tu navegador no soporta la etiqueta de video.
+                    </video>
+                    <a href="videos.php" class="btn btn-info">Ver más videos de recetas chilenas</a>
+                </div>
+
+                <div class="info">
+                    <h2>menú<br>Fondos</h2>
+
+                </div>
+                <div>
+                    <label class="menugeneral">Menú especial</label>
+                    <ul class="menuespecial"><!--lista de menu especial-->
+                        <li>Pollo asado con papas fritas $6000</li>
+                        <li>Charquican $4800</li>
+                        <li>Chorrillana para 2 $15000</li>
+                        <li>Pescado variedades $6000</li>
+                        <li>Empanadas, Pino, Jamón queso, Camarón queso, Mariscos <br>
+                            Napolitana, Atún queso, Ostión queso, Choclo queso $2500</li>
+                    </ul>
+                </div>
+                <div>
+                    <label class="menupostres">Postres</label>
+                    <ul class="postres"><!--lista de menu especial-->
+                        <li>Copa de helado $2500</li>
+                        <li>Frutas $1500</li>
+                        <li>Torta $1500</li>
+                        <li>Flan casero $1500</li>
+                        <li>Leche asada $1500</li>
+                        <li>Mote con huesillos $2000</li>
+                    </ul>
+                </div>
+                <div>
+                    <label class="menubebidas">Bebidas</label>
+                    <ul class="Bebidas">
+                        <li>Bebidas individuales $1300</li>
+                        <li>Bebidas familiares $2000</li>
+                        <li>Jugos naturales $3500 </li>
+                        <li>Agua mineral $1300</li>
+                    </ul>
+                </div>
+                <div>
+                    <label class="menucafeteria">Cafeteria</label>
+                    <ul class="cafeteria">
+                        <li>Té $1300</li>
+                        <li>Café $2000</li>
+                        <li>Chocolate $2000 </li>
+                        <li>Agua yerbas $1300</li>
+                    </ul>
+                </div>
+                <div>
+                    <label class="menutragos">Bebidas con alcohol</label>
+                    <ul class="tragos">
+                        <li>Cerveza $2500</li>
+                        <li>Vino de la casa 1 copa $1500</li>
+                        <li>Botella vino $6990</li>
+                        <li>Espumante $3000</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="mt-8">Preparación receta del día:</h4>
+                    <ol class="receta">
+                        <li>En una olla, sofríe la cebolla picada.</li>
+                        <li>Añade la carne molida y cocina hasta que esté dorada.</li>
+                        <li>Condimenta a gusto con sal, pimienta y comino.</li>
+                        <li>En una fuente para horno, coloca el pino (la mezcla de carne).</li>
+                        <li>Agrega trozos de huevo duro y aceitunas sobre el pino.</li>
+                        <li>Cubre todo con la pasta de choclo.</li>
+                        <li>Hornea a 180°C hasta que la superficie esté dorada.</li>
+                        <li>Sirve caliente y ¡a disfrutar!</li>
+                    </ol>
+                </div>
+            </div>
+            <footer><!--pie de pagina-->
+                <div class="footer_columna">
+                    <p class="titulo">Contactenos</p>
+
+                    <div>
+                        <p class="info">Calle Valparaiso, Viña del Mar</p>
+                    </div>
+                </div>
+                <div class="footer_columna">
+                    <p class="telefonos"></p>
+                    <div>
+                        <ul class="contactos">
+                            <li>Conoce nuestro restaurante</li>
+                            <li>Reservas</li>
+                            <li>Celebraciones</li>
+                            <li>Restaurante.chileno@gmail.com</li>
+                            <li>032344440</li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+            <p class="parrafo_final">"Restaurante típico Chileno Gastronomia de calidad";
+                2025 all rights reserved</p>
+        </div>
+        <script src="restaurante_chilenojs.js"></script><!--para indicar que archivo java script en este caso cargara-->
+    </body>
+    <!--script es solo para java script, php se codifica directamente dentro de html, python necesita una plantilla diferente importando from flask import Flask, render_template-->
+
+    </html>
+
+
+
+
+
+   

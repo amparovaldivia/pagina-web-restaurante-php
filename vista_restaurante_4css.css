@@ -1,0 +1,140 @@
+header{  /*comentario en css*/
+    background-color: rgb(249, 249, 171); /*color de fondo*/
+    color: black;/*color de fuente*/
+    padding: 20px; /*espacio de relleno de 20 píxeles dentro del elemento al que se aplica.*/
+    box-shadow:  0 4px 6px #c9c997 ;/* sombras alrededor de un elemento.*/
+    display: flex;/*transforma el elemento en un contenedor flexible, y la disposicion se adapte*/
+    align-items: center;/*centra los elementos horizontalmente.*/
+}
+.header-content { /*forma flexible, 
+    los elementos se colocarán uno al lado del otro en una fila.*/
+    display: flex;
+    align-items: center; /*alineacion central*/
+    margin-bottom: 20px; /* margen inferior*/
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;/*tamano fuente*/
+    margin: 0;
+    color: #8B0000;
+}
+@media (min-width: 768px) { /*Media Query, quiere decir que se adaptara si es menor a 768 pixeles, computadoras*/
+    header {
+        flex-direction: row;
+        justify-content: space-between;/*disposicion que ocupara si cumple la condicion*/
+    }
+    .header-content {
+        margin-bottom: 0;
+    }
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: beige;
+    font-family: 'Franklin Gothic Medium';
+    color: rgb(4, 4, 135);
+}
+h2 {
+    font-size: 3em;
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+/*
+    display: grid;
+    Convierte el contenedor menu en un sistema de rejilla.
+    Flexbox es para una sola dimensión, fila o columna,
+    Gridbox es para dos dimensiones filas y columnas.
+*/
+.menu-sections {
+    display: grid;
+    /*
+    gap: 20px;
+    Añade un espacio uniforme de 20 píxeles entre todas las secciones del menú,
+    tanto horizontal como verticalmente.
+    */
+    gap: 20px;
+    /*
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    Es la regla que hace que el diseño sea adaptable. Le dice al navegador
+    que cree tantas columnas de menú como quepan en la pantalla, con un
+    ancho mínimo de 280 píxeles. Esto asegura que en pantallas pequeñas
+    solo haya una columna, y en pantallas más grandes, el número
+    de columnas aumente automáticamente, y es muy util ya que en muchas ocasiones 
+    se descuadraron los containers que hice al cambiar de pantalla y son acciones 
+    importantes para aprender.
+    */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+
+#icon5 {
+    height: 300px;
+    width: 300px;/*ancho logo*/
+    margin-right: 15px;
+    border-radius: 50%; /* Icono circular */
+    object-fit: cover;
+}
+
+.ensalada {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 5px;
+}
+#icon4 {
+    height: 300px;
+    width: 300px;/*ancho logo*/
+    margin-right: 15px;
+    border-radius: 50%; /* Icono circular */
+    object-fit: cover;
+}
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.footer_columna {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer_columna .titulo {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #e74c3c;
+}
+
+.footer_columna p, .footer_columna li {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #bdc3c7;
+}
+
+.footer_columna ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.parrafo_final {
+    background-color: #1a242f;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 0.9em;
+}

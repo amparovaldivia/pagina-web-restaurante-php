@@ -1,0 +1,371 @@
+header {
+   
+    background-color: beige;
+    
+    color: black;
+    
+    padding: 20px;
+    
+    box-shadow: 0 4px 6px #c9c997;
+   
+    display: flex;
+    
+    align-items: center;
+   
+}
+
+.header-content {
+   
+    display: flex;
+    align-items: center;
+   
+    margin-bottom: 20px;
+   
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    color:#e74c3c;
+    
+    margin: 0;
+    h1 {
+    
+    width: 300px; 
+    height: 150px; 
+   
+    padding: 20px; 
+    border: 3px solid #00ff55; 
+    margin: 15px;
+    (Padding) + 3px*2 (Border) + 15px*2 (Margin) = 376px  
+}
+}
+
+#icon1 {
+    height: 100px;
+    width: 100px;
+   
+    margin-right: 15px;
+    border-radius: 50%;
+   
+    object-fit: cover;
+}
+
+#selection_menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#selection_menu form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+}
+
+#selection_menu input[type="text"],
+#selection_menu input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border-color: rgb(82, 50, 50);
+    border-radius: 8px;
+    background-color: #fcf0f0;
+    color: #333;
+}
+
+#selection_menu input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0f55a0;
+    color: rgb(244, 247, 241);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#selection_menu input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.menu-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+.boton_menu {
+    background-color: #c2e9f1;
+    color: #581c1c;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    width: 100%;
+}
+
+.boton_menu:hover {
+    background-color: #e0e0e0;
+}
+
+@media (min-width: 768px) {
+
+    
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+       
+    }
+
+    .header-content {
+        margin-bottom: 0;
+    }
+
+    #selection_menu {
+        flex-direction: row;
+        width: auto;
+        justify-content: flex-end;
+    }
+
+    #selection_menu form {
+        flex-direction: row;
+        width: auto;
+    }
+
+    #selection_menu input[type="text"],
+    #selection_menu input[type="password"] {
+        width: auto;
+    }
+
+    .menu-links {
+        flex-direction: row;
+        width: auto;
+        margin-top: 0;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+    color: #07396f;
+    font-family: 'Franklin Gothic Medium';
+
+}
+
+h2 {
+    font-size: 3em;
+    color: #8B0000;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+
+    display: grid;
+   
+.menu {
+    display: grid;
+   
+    gap: 20px;
+   
+   
+    gap: 20px;
+    
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.sub_container {
+    background-color: #f5fae9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(61, 56, 56, 0.1);
+    align-items: center;
+}
+
+.info {
+
+    width: 33%;
+    float: left;
+    font-size: larger;
+    font-style: italic;
+    display: flex;
+    flex-direction: row;
+}
+
+.menugeneral {
+    font-size: 1.5em;
+    color: #8B0000;
+}
+
+.menuespecial {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 5px;
+}
+
+.menupostres {
+    font-size: 1.5em;
+    color: #8B0000;
+}
+
+.Postres {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 5px;
+}
+
+.menubebidas {
+    font-size: 1.5em;
+    color: #8B0000;
+}
+
+.Bebidas {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 5px;
+}
+
+.menucafeteria {
+    font-size: 1.5em;
+    color: #8B0000;
+}
+
+.cafeteria {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 5px;
+}
+
+.menutragos {
+    font-size: 1.5em;
+    color: #8B0000;
+}
+
+.tragos {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    display: block;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 5px;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.footer_columna {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer_columna .titulo {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #e74c3c;
+}
+
+.footer_columna p,
+.footer_columna li {
+    margin: 5px 0;
+    font-size: 1em;
+    color: #bdc3c7;
+}
+
+.footer_columna ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.parrafo_final {
+    background-color: #1a242f;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+
+
+
+
+.video-container {
+    width: 80%;
+    background-color: #e0d6d6;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    text-align: center;
+}
+
+video {
+    height: 30%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.receta {
+    font-size: 1.5em;
+    color: #8B0000;
+}
+
+    
+   
+    
+   
+
+/* ASIGNACIÓN DE ÁREAS (Mapeo de IDs a los nombres del dibujo) 
+#quienes-somos         { grid-area: quienes-somos; }
+#platos                { grid-area: platos; }
+#bebidas               { grid-area: bebidas; }
+#postres               { grid-area: postres; }
+#especialidades        { grid-area: especialidades; }
+#promociones           { grid-area: promociones; }
+#plato-semana          { grid-area: plato-semana; }
+#videos-relacionados   { grid-area: videos-relacionados; }
+#formulario            { grid-area: formulario; }*/
+
+/* Estilo visual base (para que se noten los bloques) */
+/*.grid-area {
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}*/
